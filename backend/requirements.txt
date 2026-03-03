@@ -1,0 +1,10 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-binance==1.0.19
+sqlalchemy==2.0.35
+aiosqlite==0.20.0
+pydantic-settings==2.5.2
+websockets==13.0
+scikit-learn
+numpy
+greenlet
